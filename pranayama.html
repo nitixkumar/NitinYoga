@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranayama - Shanti Space</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4CAF50', // A calming green
+                        'secondary': '#8BC34A', // Lighter green
+                        'accent': '#FFC107', // Gold/Yellow accent
+                        'bg-light': '#F5F5F5',
+                        'text-dark': '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .technique-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .technique-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-bg-light font-sans text-text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex-shrink-0 text-xl font-bold text-primary hover:text-secondary transition duration-150">
+                    Shanti Space
+                </a>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="yoga_asanas.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Yoga Asanas</a>
+                    <a href="pranayama.html" class="text-primary font-bold px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out border-b-2 border-primary">Pranayama</a>
+                    <a href="about.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Philosophy</a>
+                    <a href="contact.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Pranayama Content -->
+    <main class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-bold text-center mb-4 text-primary">The Power of Pranayama (Breath Control)</h1>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-16 text-gray-600">
+                These techniques control Prana (life force) through various breathing patterns, purifying the body and stabilizing the mind.
+            </p>
+
+            <!-- Pranayama Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Technique 1: Anulom Vilom (Alternate Nostril Breathing) -->
+                <div class="technique-card p-6 rounded-xl shadow-md bg-white border-l-4 border-accent">
+                    <div class="h-48 bg-bg-light rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/F5F5F5/333333?text=Anulom+Vilom" alt="Anulom Vilom" class="w-full h-full object-cover opacity-90">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">1. Anulom Vilom</h3>
+                    <p class="text-gray-500 mb-4">Alternate Nostril Breathing</p>
+                    <p class="text-sm text-gray-600">
+                        Balances the energy channels (Nadis) in the body, leading to a calm, focused, and meditative state. Excellent for reducing anxiety and improving respiratory function.
+                    </p>
+                </div>
+
+                <!-- Technique 2: Kapalbhati (Skull Shining Breath) -->
+                <div class="technique-card p-6 rounded-xl shadow-md bg-white border-l-4 border-accent">
+                    <div class="h-48 bg-bg-light rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/F5F5F5/333333?text=Kapalbhati" alt="Kapalbhati" class="w-full h-full object-cover opacity-90">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">2. Kapalbhati</h3>
+                    <p class="text-gray-500 mb-4">Skull Shining Breath</p>
+                    <p class="text-sm text-gray-600">
+                        A powerful cleansing and energizing breath. It involves sharp, active exhalations followed by passive inhalations. It helps purify the blood and improve digestion.
+                    </p>
+                </div>
+
+                <!-- Technique 3: Bhramari (Humming Bee Breath) -->
+                <div class="technique-card p-6 rounded-xl shadow-md bg-white border-l-4 border-accent">
+                    <div class="h-48 bg-bg-light rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/F5F5F5/333333?text=Bhramari" alt="Bhramari" class="w-full h-full object-cover opacity-90">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">3. Bhramari</h3>
+                    <p class="text-gray-500 mb-4">Humming Bee Breath</p>
+                    <p class="text-sm text-gray-600">
+                        The rhythmic buzzing sound helps soothe the nerves, relieve tension, and quiet the mind. It is highly effective for managing anger and frustration.
+                    </p>
+                </div>
+
+                <!-- Technique 4: Ujjayi (Ocean Breath) -->
+                <div class="technique-card p-6 rounded-xl shadow-md bg-white border-l-4 border-accent">
+                    <div class="h-48 bg-bg-light rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/F5F5F5/333333?text=Ujjayi" alt="Ujjayi Breath" class="w-full h-full object-cover opacity-90">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">4. Ujjayi</h3>
+                    <p class="text-gray-500 mb-4">Ocean Breath</p>
+                    <p class="text-sm text-gray-600">
+                        Often used during Asana practice, this breath creates a gentle, audible sound at the back of the throat. It helps regulate the flow of breath and focus the mind.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-text-dark text-white py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Shanti Space. All rights reserved. | Namaste.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

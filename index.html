@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanti Space: Yoga & Pranayama</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4CAF50', // A calming green
+                        'secondary': '#8BC34A', // Lighter green
+                        'accent': '#FFC107', // Gold/Yellow accent
+                        'bg-light': '#F5F5F5',
+                        'text-dark': '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Styling for general page content */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-bg-light font-sans text-text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Home Link -->
+                <a href="index.html" class="flex-shrink-0 text-xl font-bold text-primary hover:text-secondary transition duration-150">
+                    Shanti Space
+                </a>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <!-- Updated Navigation Links -->
+                    <a href="yoga_asanas.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Yoga Asanas</a>
+                    <a href="pranayama.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Pranayama</a>
+                    <a href="about.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Philosophy</a>
+                    <a href="contact.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home View Content -->
+    <main class="min-h-screen">
+        <!-- Hero Section -->
+        <header class="bg-primary text-white py-20 rounded-b-3xl shadow-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-4 leading-tight">
+                    Embrace the Journey to Wellness
+                </h1>
+                <p class="text-xl md:text-2xl font-light mb-8 opacity-90">
+                    A simple guide to Yoga and Pranayama for balance, strength, and peace.
+                </p>
+                <a href="yoga_asanas.html" class="inline-block bg-accent text-text-dark font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition duration-300">
+                    Explore Poses
+                </a>
+            </div>
+        </header>
+
+        <!-- Featurette Section -->
+        <section class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-primary">Why Practice with Shanti Space?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-accent mx-auto mb-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-8V6h2v4h4v2h-4v4h-2v-4H6v-2h4z" clip-rule="evenodd" /></svg>
+                        <h3 class="text-xl font-semibold mb-2">Physical Strength</h3>
+                        <p class="text-gray-600">Build flexibility, muscle tone, and improve overall vitality through mindful movement.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-accent mx-auto mb-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm0 14a6 6 0 110-12 6 6 0 010 12zM9 9a1 1 0 00-1 1v1h2v-1a1 1 0 00-1-1zm0 3a1 1 0 100 2 1 1 0 000-2z" /></svg>
+                        <h3 class="text-xl font-semibold mb-2">Mental Clarity</h3>
+                        <p class="text-gray-600">Use breath work to calm the nervous system, reduce stress, and enhance concentration.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-accent mx-auto mb-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9 9a1 1 0 012 0v3a1 1 0 11-2 0V9zm1-7a1 1 0 00-1 1v2a1 1 0 102 0V3a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
+                        <h3 class="text-xl font-semibold mb-2">Spiritual Growth</h3>
+                        <p class="text-gray-600">Connect with your deeper self and experience inner peace and harmony through practice.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Teaser -->
+        <section id="teaser" class="bg-secondary text-white py-16 md:py-20 shadow-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Transform Your Daily Life?</h2>
+                <p class="text-xl font-light mb-8 max-w-4xl mx-auto">
+                    Learn the philosophy behind the practice and connect with our community on the About page.
+                </p>
+                <a href="about.html" class="inline-block bg-white text-primary font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition duration-300">
+                    Our Philosophy
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-text-dark text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Shanti Space. All rights reserved. | Namaste.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

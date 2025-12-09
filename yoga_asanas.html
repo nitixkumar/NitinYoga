@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Asanas - Shanti Space</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4CAF50', // A calming green
+                        'secondary': '#8BC34A', // Lighter green
+                        'accent': '#FFC107', // Gold/Yellow accent
+                        'bg-light': '#F5F5F5',
+                        'text-dark': '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Styling for the hover effect on pose cards */
+        .pose-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .pose-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-bg-light font-sans text-text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex-shrink-0 text-xl font-bold text-primary hover:text-secondary transition duration-150">
+                    Shanti Space
+                </a>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="yoga_asanas.html" class="text-primary font-bold px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out border-b-2 border-primary">Yoga Asanas</a>
+                    <a href="pranayama.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Pranayama</a>
+                    <a href="about.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Philosophy</a>
+                    <a href="contact.html" class="text-text-dark hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Yoga Asanas Content -->
+    <main class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-bold text-center mb-4 text-primary">Essential Yoga Asanas (Postures)</h1>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-16 text-gray-600">
+                Explore these foundational postures to build strength, flexibility, and improve your overall mind-body connection.
+            </p>
+
+            <!-- Asanas Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Pose 1: Tadasana (Mountain Pose) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/4CAF50/ffffff?text=Tadasana" alt="Tadasana Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">1. Tadasana</h3>
+                    <p class="text-gray-500 mb-4">Mountain Pose</p>
+                    <p class="text-sm text-gray-600">
+                        The foundation for all standing asanas. It promotes stability, strengthens the thighs and ankles, and improves posture by creating length through the spine.
+                    </p>
+                </div>
+
+                <!-- Pose 2: Virabhadrasana II (Warrior II Pose) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/8BC34A/ffffff?text=Warrior+II" alt="Warrior II Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">2. Virabhadrasana II</h3>
+                    <p class="text-gray-500 mb-4">Warrior II Pose</p>
+                    <p class="text-sm text-gray-600">
+                        Builds incredible stamina and concentration. It stretches the hips, groins, and shoulders, and strengthens the legs and core. A pose of dedication and power.
+                    </p>
+                </div>
+
+                <!-- Pose 3: Bhujangasana (Cobra Pose) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/4CAF50/ffffff?text=Bhujangasana" alt="Bhujangasana Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">3. Bhujangasana</h3>
+                    <p class="text-gray-500 mb-4">Cobra Pose</p>
+                    <p class="text-sm text-gray-600">
+                        This heart-opening backbend strengthens the spine, relieves stress, and stretches the chest and abdomen. Remember to use back muscles more than arm strength.
+                    </p>
+                </div>
+
+                 <!-- Pose 4: Trikonasana (Triangle Pose) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/8BC34A/ffffff?text=Trikonasana" alt="Trikonasana Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">4. Trikonasana</h3>
+                    <p class="text-gray-500 mb-4">Triangle Pose</p>
+                    <p class="text-sm text-gray-600">
+                        A standing pose that stretches the hips, groins, hamstrings, and calves. It also stimulates the abdominal organs and helps relieve stress. Focus on keeping the spine straight.
+                    </p>
+                </div>
+
+                <!-- Pose 5: Adho Mukha Svanasana (Downward-Facing Dog) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/4CAF50/ffffff?text=Downward+Dog" alt="Downward-Facing Dog Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">5. Adho Mukha Svanasana</h3>
+                    <p class="text-gray-500 mb-4">Downward-Facing Dog</p>
+                    <p class="text-sm text-gray-600">
+                        A restorative inversion that calms the brain and helps relieve stress. It stretches the shoulders, hamstrings, calves, and lengthens the spine.
+                    </p>
+                </div>
+
+                <!-- Pose 6: Vrksasana (Tree Pose) -->
+                <div class="pose-card bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                    <div class="h-48 bg-secondary rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="https://placehold.co/400x300/8BC34A/ffffff?text=Tree+Pose" alt="Tree Pose" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-text-dark mb-2">6. Vrksasana</h3>
+                    <p class="text-gray-500 mb-4">Tree Pose</p>
+                    <p class="text-sm text-gray-600">
+                        An excellent balancing pose that strengthens the thighs, calves, ankles, and spine. It helps establish equilibrium and promotes a feeling of grounding.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-text-dark text-white py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Shanti Space. All rights reserved. | Namaste.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
